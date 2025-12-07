@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Bike Rental Platform
 
 A comprehensive peer-to-peer e-bike rental platform built with Django REST Framework and React. This platform allows users to list their e-bikes for rent and discover available e-bikes in their area.
@@ -244,3 +245,7 @@ npm test
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details. 
+=======
+# Peer-to-Peer-bike-rental-System-
+BoltBike is a peer-to-peer e-bike listing platform where owners can showcase their bikes and users can browse, filter, and view details through a React–Django powered system with secure authentication.
+>>>>>>> 53aa8c34fcadf6bad9c20887ce9e0be45bf6a0d3
